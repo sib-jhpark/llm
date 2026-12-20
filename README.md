@@ -423,3 +423,9 @@ Interview:
 --- 
 
 이 문서는 포트폴리오를 "연구자"가 아니라 "즉시 투입 가능한 엔지니어"처럼 보이게 만드는 것을 목표로 설계되었습니다.
+
+## License
+
+Original project materials are covered by the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party materials retain their own terms.
+
+External datasets, including any copies of the Iris dataset, are excluded.
